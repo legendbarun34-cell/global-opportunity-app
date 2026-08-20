@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+
+  <title>Global Opportunity</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      color: #111;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 28px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #ccc;
+      font-size: 15px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      padding: 24px 18px;
+    }
+
+    .welcome {
+      background: white;
+      padding: 22px;
+      border-radius: 18px;
+      margin-bottom: 22px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    }
+
+    .welcome h2 {
+      margin-bottom: 8px;
+    }
+
+    .welcome p {
+      color: #666;
+      line-height: 1.5;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .feature {
+      background: white;
+      border: none;
+      border-radius: 18px;
+      padding: 22px 15px;
+      text-align: left;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+      font-size: 16px;
+      transition: 0.2s;
+    }
+
+    .feature:active {
+      transform: scale(0.97);
+    }
+
+    .icon {
+      font-size: 30px;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .feature strong {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .feature span {
+      color: #777;
+      font-size: 13px;
+    }
+
+    .status {
+      margin-top: 24px;
+      background: #111;
+      color: white;
+      padding: 18px;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      color: #888;
+      padding: 25px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🌍 Global Opportunity</h1>
+    <p>Save money. Find opportunities. Make better decisions.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="welcome">
+      <h2>What do you need help with today?</h2>
+      <p>
+        Explore opportunities, discover ways to save money,
+        learn useful skills and make smarter decisions.
+      </p>
+    </section>
+
+    <section class="features">
+
+      <button class="feature" onclick="showMessage('Save Money')">
+        <span class="icon">💰</span>
+        <strong>Save Money</strong>
+        <span>Find better value and useful deals.</span>
+      </button>
+
+      <button class="feature" onclick="showMessage('Make Money')">
+        <span class="icon">💼</span>
+        <strong>Make Money</strong>
+        <span>Discover legitimate earning opportunities.</span>
+      </button>
+
+      <button class="feature" onclick="showMessage('Check Trust')">
+        <span class="icon">🛡️</span>
+        <strong>Check Trust</strong>
+        <span>Learn how to verify businesses and offers.</span>
+      </button>
+
+      <button class="feature" onclick="showMessage('AI Assistant')">
+        <span class="icon">🤖</span>
+        <strong>AI Assistant</strong>
+        <span>Get help making better decisions.</span>
+      </button>
+
+      <button class="feature" onclick="showMessage('Learn Skills')">
+        <span class="icon">📚</span>
+        <strong>Learn Skills</strong>
+        <span>Discover skills that can lead to income.</span>
+      </button>
+
+      <button class="feature" onclick="showMessage('Opportunities')">
+        <span class="icon">🚀</span>
+        <strong>Opportunities</strong>
+        <span>Discover useful opportunities around you.</span>
+      </button>
+
+    </section>
+
+    <div class="status">
+      🚀 Version 1.0 — We're building something bigger.
+    </div>
+
+  </main>
+
+  <footer>
+    © 2026 Global Opportunity
+  </footer>
+
+  <script>
+    function showMessage(feature) {
+      alert(feature + " is coming soon. We're building it step by step!");
+    }
+  </script>
+
+</body>
+</html>
