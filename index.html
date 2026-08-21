@@ -185,10 +185,29 @@
   </footer>
 
   <script>
-    function showMessage(feature) {
-      alert(feature + " is coming soon. We're building it step by step!");
+  function showMessage(feature) {
+
+    if (feature === "Save Money") {
+      alert(
+        "💰 SAVE MONEY\n\n" +
+        "Here are some simple ways to save money:\n\n" +
+        "1. Compare prices before buying.\n" +
+        "2. Look for discounts and useful deals.\n" +
+        "3. Avoid unnecessary spending.\n" +
+        "4. Set a weekly or monthly savings goal.\n" +
+        "5. Keep track of where your money goes.\n\n" +
+        "🌍 Global Opportunity will bring you more money-saving tools and opportunities soon."
+      );
+
+    } else {
+      alert(
+        feature +
+        " is coming soon. We're building it step by step!"
+      );
     }
-  </script>
+
+  }
+</script>
 
 </body>
 </html>
